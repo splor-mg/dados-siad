@@ -10,7 +10,7 @@
       "format": "csv",
       "mediatype": "text/csv",
       "encoding": "utf-8",
-      "hash": "sha256:95bddda1a72a293d6f5deeaa7fcd1797521c56c18c5ebe6ed784399c13c5d2a3",
+      "hash": "sha256:f569f5eca5a89bc86dd7e89fbfa6b4a1547c56473c3e3adb469f756946b2ce83",
       "bytes": 1156075,
       "fields": 22,
       "rows": 4817,
@@ -133,25 +133,25 @@
           },
           {
             "name": "quantidade_empenhada",
-            "type": "string",
+            "type": "number",
             "title": "Qtde Despesa Empenhada",
             "description": "Quantidade despesa empenhada do item de materail/serviço, calculada a partir de:\nQtde empenho + Qtde reforço empenho - Qtde anulação empenho - Qtde anulação despesa orçamentária - Qtde cancelamento restos a pagar + Qtde reestabelecimento restos a pagar.\nAtenção: Valores igua a zero no caso de serviço com controle por valor.\nValores negativos poderão ser exibidos dependendo do detalhamento da consulta.\n"
           },
           {
             "name": "vlr_empenhado",
-            "type": "string",
+            "type": "number",
             "title": "Valor Despesa Empenhada",
             "description": "Valor líquido, em reais, da despesa empenhada.\n"
           },
           {
             "name": "quantidade_liquidada",
-            "type": "string",
+            "type": "number",
             "title": "Qtde Despesa Liquidada",
             "description": "Quantidade despesa empenhada do item de materail/serviço, calculada a partir de:\nQtde conformidade orçamentaria + Qtde conformidade restos a pagar - Qtde anulação conformidade orçamentária - Qtde anulação conformidade restos a pagar - Qtde anulação despesa orçamentária - Qtde anulação despesa restos a pagar.\nAtenção: Valores igua a zero no caso de serviço com controle por valor.\nValores negativos poderão ser exibidos dependendo do detalhamento da consulta.\n"
           },
           {
             "name": "vlr_liquidado",
-            "type": "string",
+            "type": "number",
             "title": "Valor Despesa Liquidada",
             "description": "Valor total da despesa liquidada, em reais.\n"
           },
@@ -201,7 +201,7 @@
               "99999999999999"
             ],
             "constraints": {
-              "pattern": "^((\\d{2}\\.\\d{3}\\.\\d{3}/\\d{4}-\\d{2}|\\d{3}\\.\\d{3}\\.\\d{3}[/-]\\d{2}|CPF:[0-9a-f]{32})|CPF:[0-9a-f]{32})$"
+              "pattern": "^(\\d{2}\\.\\d{3}\\.\\d{3}/\\d{4}-\\d{2}|\\d{3}\\.\\d{3}\\.\\d{3}[/-]\\d{2}|CPF:[0-9a-f]{32})$"
             }
           },
           {
@@ -227,5 +227,5 @@
     }
   ],
   "owner_org": "secretaria-de-estado-de-planejamento-e-gestao-seplag",
-  "updated_at": "2026-12-03T14:00:34"
+  "updated_at": "2026-12-03T20:34:31"
 }
