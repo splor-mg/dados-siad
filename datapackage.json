@@ -10,10 +10,10 @@
       "format": "csv",
       "mediatype": "text/csv",
       "encoding": "utf-8",
-      "hash": "sha256:f569f5eca5a89bc86dd7e89fbfa6b4a1547c56473c3e3adb469f756946b2ce83",
-      "bytes": 1156075,
-      "fields": 22,
-      "rows": 4817,
+      "hash": "sha256:60a1fa16e3a19b38d0fab8719eaebe86fc68f4df768fec2e96e4e996a13ffb0f",
+      "bytes": 2855131,
+      "fields": 32,
+      "rows": 4827,
       "dialect": {
         "csv": {
           "delimiter": ","
@@ -42,6 +42,24 @@
             }
           },
           {
+            "name": "uo_sigla",
+            "type": "string",
+            "title": "Unidade Orçamentária - Sigla",
+            "description": "Nome abreviado ou sigla da unidade orçamentária.\n",
+            "constraints": {
+              "maxLength": 500
+            }
+          },
+          {
+            "name": "uo_nome",
+            "type": "string",
+            "title": "Unidade Orçamentária - Nome",
+            "description": "Nome completo da Unidade Orçamentária.\n",
+            "constraints": {
+              "maxLength": 500
+            }
+          },
+          {
             "name": "acao_cod",
             "type": "string",
             "title": "Ação - Código",
@@ -55,6 +73,15 @@
             }
           },
           {
+            "name": "acao_desc",
+            "type": "string",
+            "title": "Ação - Descrição",
+            "description": "Descrição do conjunto de operações, limitadas no tempo (projeto) ou realizadas de modo contínuo e permanente (atividade)\ndos quais resulta um produto final (projeto) ou necessárias à manutenção da ação governamental.\n",
+            "constraints": {
+              "maxLength": 500
+            }
+          },
+          {
             "name": "grupo_cod",
             "type": "string",
             "title": "Grupo Despesa - Código",
@@ -64,12 +91,48 @@
             }
           },
           {
+            "name": "grupo_desc",
+            "type": "string",
+            "title": "Grupo Despesa - Descrição",
+            "description": "Descrição do grupo de natureza econômica da despesa.\n",
+            "constraints": {
+              "maxLength": 500
+            }
+          },
+          {
+            "name": "categoria_cod",
+            "type": "string",
+            "title": "Categoria Econômica - Código",
+            "description": "Código da categoria econômica.\n",
+            "constraints": {
+              "pattern": "^(1|2|3|4|7|9)$"
+            }
+          },
+          {
+            "name": "categoria_desc",
+            "type": "string",
+            "title": "Categoria Econômica Despesa - Desc",
+            "description": "Descrição da categoria econômica da despesa.\n",
+            "constraints": {
+              "maxLength": 500
+            }
+          },
+          {
             "name": "iag_cod",
             "type": "string",
             "title": "Identificador Orçamento - Código",
             "description": "Código do identificador do orçamento conforme o SIAFI-MG.\n",
             "constraints": {
               "pattern": "^[0-7]$"
+            }
+          },
+          {
+            "name": "iag_desc",
+            "type": "string",
+            "title": "Identificador Orçamento - Descrição",
+            "description": ".\n",
+            "constraints": {
+              "maxLength": 500
             }
           },
           {
@@ -83,12 +146,30 @@
             }
           },
           {
+            "name": "fonte_desc",
+            "type": "string",
+            "title": "Fonte Recurso - Descrição",
+            "description": "Descrição da fonte dos recursos financeiros.\n",
+            "constraints": {
+              "maxLength": 500
+            }
+          },
+          {
             "name": "ipu_cod",
             "type": "string",
             "title": "Procedência - Código",
             "description": "Código identificador da procedência dos recursos.\nIdentifica a origem e a utilização dos recursos.\nO identificador de procedência e uso (IPU) informa, dentre outros, se os recursos serão para livre utilização, se foram transferidos de outra unidade orçamentária, se objetivam oferecer contrapartida a convênios, acordos e ajustes, se voltam para o financiamento de inativos do FFP ou ainda se referem-se aos investimentos do Propag.\n",
             "constraints": {
               "pattern": "^\\d{1}$"
+            }
+          },
+          {
+            "name": "ipu_desc",
+            "type": "string",
+            "title": "Procedência - Descrição",
+            "description": "Descrição da procedência dos recursos financeiros.\n",
+            "constraints": {
+              "maxLength": 500
             }
           },
           {
@@ -102,6 +183,15 @@
             ],
             "constraints": {
               "pattern": "^[1-9]\\d{0,3}$"
+            }
+          },
+          {
+            "name": "elemento_item_desc",
+            "type": "string",
+            "title": "Elemento Item Despesa - Descrição",
+            "description": "Descrição do elemento item de despesa.\n",
+            "constraints": {
+              "maxLength": 500
             }
           },
           {
@@ -201,7 +291,7 @@
               "99999999999999"
             ],
             "constraints": {
-              "pattern": "^(\\d{2}\\.\\d{3}\\.\\d{3}/\\d{4}-\\d{2}|\\d{3}\\.\\d{3}\\.\\d{3}[/-]\\d{2}|CPF:[0-9a-f]{32})$"
+              "pattern": "^((\\d{2}\\.\\d{3}\\.\\d{3}/\\d{4}-\\d{2}|\\d{3}\\.\\d{3}\\.\\d{3}[/-]\\d{2}|CPF:[0-9a-f]{32})|CPF:[0-9a-f]{32})$"
             }
           },
           {
@@ -227,5 +317,5 @@
     }
   ],
   "owner_org": "secretaria-de-estado-de-planejamento-e-gestao-seplag",
-  "updated_at": "2026-12-03T20:34:31"
+  "updated_at": "2026-12-04T16:07:07"
 }
