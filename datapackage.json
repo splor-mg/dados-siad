@@ -10,7 +10,7 @@
       "format": "csv",
       "mediatype": "text/csv",
       "encoding": "utf-8",
-      "hash": "sha256:afe3bc9e073469b60b208e87b0ae450e2463a8e0691fb54aeb876adace5b0e08",
+      "hash": "sha256:4d46c58aa1244b6bf7dd866a0600abff478ef2414cfc7708d89e87e3d420f7cc",
       "bytes": 2888502,
       "fields": 32,
       "rows": 4881,
@@ -317,5 +317,5 @@
     }
   ],
   "owner_org": "secretaria-de-estado-de-planejamento-e-gestao-seplag",
-  "updated_at": "2026-12-16T10:40:21"
+  "updated_at": "2026-12-16T13:38:44"
 }
