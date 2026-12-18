@@ -10,8 +10,8 @@
       "format": "csv",
       "mediatype": "text/csv",
       "encoding": "utf-8",
-      "hash": "sha256:ce85efce253819d438413d672ad347e03dd02d0973a7964f3cd76cb19c9bbab4",
-      "bytes": 2893911,
+      "hash": "sha256:fa22fd7a42947db0e60d70bed7c91c414124682279880b1a87d8bac99edc428d",
+      "bytes": 2893909,
       "fields": 32,
       "rows": 4890,
       "dialect": {
@@ -228,7 +228,7 @@
             "description": "Quantidade despesa empenhada do item de materail/serviço, calculada a partir de:\nQtde empenho + Qtde reforço empenho - Qtde anulação empenho - Qtde anulação despesa orçamentária - Qtde cancelamento restos a pagar + Qtde reestabelecimento restos a pagar.\nAtenção: Valores igua a zero no caso de serviço com controle por valor.\nValores negativos poderão ser exibidos dependendo do detalhamento da consulta.\n"
           },
           {
-            "name": "vlr_empenhado",
+            "name": "vl_empenhado",
             "type": "number",
             "title": "Valor Despesa Empenhada",
             "description": "Valor líquido, em reais, da despesa empenhada.\n"
@@ -240,13 +240,13 @@
             "description": "Quantidade despesa empenhada do item de materail/serviço, calculada a partir de:\nQtde conformidade orçamentaria + Qtde conformidade restos a pagar - Qtde anulação conformidade orçamentária - Qtde anulação conformidade restos a pagar - Qtde anulação despesa orçamentária - Qtde anulação despesa restos a pagar.\nAtenção: Valores igua a zero no caso de serviço com controle por valor.\nValores negativos poderão ser exibidos dependendo do detalhamento da consulta.\n"
           },
           {
-            "name": "vlr_liquidado",
+            "name": "vl_liquidado",
             "type": "number",
             "title": "Valor Despesa Liquidada",
             "description": "Valor total da despesa liquidada, em reais.\n"
           },
           {
-            "name": "num_contrato",
+            "name": "contrato_num",
             "type": "string",
             "title": "Número Contrato",
             "description": "Número de registro do contrato.\n",
@@ -317,5 +317,5 @@
     }
   ],
   "owner_org": "secretaria-de-estado-de-planejamento-e-gestao-seplag",
-  "updated_at": "2026-12-18T11:09:00"
+  "updated_at": "2026-12-18T13:11:58"
 }
